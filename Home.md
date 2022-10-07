@@ -5,3 +5,5 @@ Welcome to the user-experience-showcase wiki!
 | col 1 text | col 2 text | col 3 text |
 
 ![decorative yellow flowers ](https://github.com/marianjones170/user-experience-showcase/blob/main/Screen%20Shot%202022-09-06%20at%207.50.45%20PM.png)
+
+[marianjones170@gmail.com](mailto:marianjones170@gmail.com)
